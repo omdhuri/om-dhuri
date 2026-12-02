@@ -1,34 +1,59 @@
 import { useEffect } from "react";
 
 /**
- * Adds `.is-visible` to every `.reveal` element once it enters the viewport.
- * Elements can opt into a delay via `data-delay="120"` (milliseconds).
+ * Progressively reveals below-the-fold `.reveal` elements as they enter the viewport.
+ * Above-the-fold Hero elements stay untouched at opacity 1 to protect FCP/LCP and avoid forced reflows.
  */
 export function useScrollReveal() {
   useEffect(() => {
-    const nodes = Array.from(document.querySelectorAll<HTMLElement>(".reveal"));
+    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReduced) return;
+
+    const nodes = Array.from(document.querySelectorAll<HTMLElement>("section:not(#top) .reveal"));
     if (!nodes.length) return;
 
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) {
-      nodes.forEach((n) => n.classList.add("is-visible"));
-      return;
-    }
+    const timers: number[] = [];
+    let initialized = false;
 
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
+        if (!initialized) {
+          initialized = true;
+          for (const entry of entries) {
+            const el = entry.target as HTMLElement;
+            if (entry.isIntersecting || (entry.rootBounds && entry.boundingClientRect.top < entry.rootBounds.bottom)) {
+              observer.unobserve(el);
+            } else {
+              el.classList.add("reveal-pending");
+            }
+          }
+          return;
+        }
+
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
           const el = entry.target as HTMLElement;
           const delay = Number(el.dataset.delay ?? 0);
-          window.setTimeout(() => el.classList.add("is-visible"), delay);
+          const show = () => {
+            el.classList.remove("reveal-pending");
+            el.classList.add("is-visible");
+          };
+          if (delay > 0) {
+            timers.push(window.setTimeout(show, delay));
+          } else {
+            show();
+          }
           observer.unobserve(el);
-        });
+        }
       },
       { threshold: 0.08, rootMargin: "0px 0px -6% 0px" },
     );
 
-    nodes.forEach((n) => observer.observe(n));
-    return () => observer.disconnect();
+    for (const n of nodes) observer.observe(n);
+
+    return () => {
+      observer.disconnect();
+      for (const t of timers) window.clearTimeout(t);
+    };
   }, []);
 }

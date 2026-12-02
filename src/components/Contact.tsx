@@ -1,5 +1,5 @@
 import SectionHeader from "./SectionHeader";
-import { ArrowUp, ArrowUpRight, GithubIcon, LinkedinIcon, MailIcon, XIcon, DownloadIcon } from "./Icons";
+import { ArrowUp, ArrowUpRight, GithubIcon, LinkedinIcon, XIcon } from "./Icons";
 
 const SOCIAL_CIRCLES = [
   { icon: GithubIcon, label: "GitHub", href: "https://github.com/omdhuri" },
@@ -25,14 +25,14 @@ export default function Contact() {
       />
       <div className="relative mx-auto max-w-[1512px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col items-center text-center">
-          <SectionHeader num="03" label="Contact" />
+          <SectionHeader num="04" label="Contact" />
           <div className="reveal" data-delay="80">
             <h2 className="mt-10 max-w-[900px] text-[clamp(2.6rem,6.4vw,5.8rem)] font-bold leading-[1.02] tracking-[-0.03em] text-ink">
               Let's build something great together<span className="text-accent">.</span>
             </h2>
           </div>
           <div className="reveal" data-delay="160">
-            <p className="mt-7 max-w-[440px] text-[15px] leading-relaxed text-neutral-500">
+            <p className="mt-7 max-w-[440px] text-[15px] leading-relaxed text-neutral-600">
               Have a project in mind, or just want to say hi? My inbox is always open — I usually reply within a day.
             </p>
           </div>
@@ -55,7 +55,7 @@ export default function Contact() {
               <span className="text-[9.5px] font-semibold uppercase tracking-[0.1em] text-ink sm:text-[11px] sm:tracking-[0.26em]">
                 omdhuri.dev@gmail.com
               </span>
-              <ArrowUpRight className="h-4 w-4 text-neutral-400 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
+              <ArrowUpRight className="h-4 w-4 text-neutral-600 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
             </a>
           </div>
           <div className="reveal mt-10 flex items-center gap-4" data-delay="320">
@@ -78,7 +78,7 @@ export default function Contact() {
           <span className="text-lg font-extrabold tracking-[-0.05em] text-ink">
             OD<span className="text-accent">.</span>
           </span>
-          <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-neutral-500">
+          <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-neutral-600">
             © {new Date().getFullYear()} Om Dhuri — Based in India
           </p>
           <a

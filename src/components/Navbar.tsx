@@ -19,13 +19,15 @@ export default function Navbar() {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
-    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+    };
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
+    if (!open) return;
+    document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = "";
     };
@@ -96,7 +98,7 @@ export default function Navbar() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="grid h-11 w-11 place-items-center rounded-full border border-black/10 bg-white/80 text-ink backdrop-blur transition hover:bg-white xl:hidden"
+            className="grid h-11 w-11 place-items-center rounded-full border border-black/10 bg-white/95 text-ink transition hover:bg-white xl:hidden"
           >
             {open ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
           </button>
@@ -105,8 +107,9 @@ export default function Navbar() {
 
       {/* Mobile drawer */}
       <div
-        className={`overflow-hidden border-b border-black/5 bg-[#f2f2f2]/95 backdrop-blur-xl transition-[max-height,opacity] duration-500 xl:hidden ${
-          open ? "max-h-[420px] opacity-100" : "max-h-0 opacity-0"
+        aria-hidden={!open}
+        className={`overflow-hidden border-b border-black/5 bg-[#f2f2f2]/95 transition-[max-height,opacity,visibility] duration-500 xl:hidden ${
+          open ? "visible max-h-[420px] opacity-100 backdrop-blur-xl" : "invisible max-h-0 opacity-0"
         }`}
       >
         <ul className="mx-auto flex max-w-[1512px] flex-col gap-1 px-5 pt-0 pb-5 sm:px-8">

@@ -3,6 +3,7 @@ import Marquee from "./components/Marquee";
 import Navbar from "./components/Navbar";
 import About from "./components/About";
 import Projects from "./components/Projects";
+import Faq from "./components/Faq";
 import Contact from "./components/Contact";
 import { useScrollReveal } from "./hooks/useScrollReveal";
 
@@ -17,6 +18,7 @@ export default function App() {
         <Marquee />
         <About />
         <Projects />
+        <Faq />
         <Contact />
       </main>
     </div>

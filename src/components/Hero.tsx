@@ -11,33 +11,35 @@ import {
   DownloadIcon,
 } from "./Icons";
 
-const portrait = "/images/portrait2.png";
+import { ENTITY } from "../siteData";
+
+const portrait = ENTITY.portrait;
 
 const FOCUS = [
   {
     n: "01",
-    title: "Web Development",
-    copy: ["Building modern, responsive", "and high performance websites."],
+    title: "AI & Backend Systems",
+    copy: ["Building multimodal AI & APIs", "with Python, FastAPI & Gemini."],
     Icon: CodeIcon,
   },
   {
     n: "02",
-    title: "Creative Development",
-    copy: ["Bringing ideas to life with", "clean code & design."],
+    title: "Full-Stack Web Apps",
+    copy: ["Shipping fast, accessible UIs", "with React, TypeScript & Tailwind."],
     Icon: PaletteIcon,
   },
   {
     n: "03",
-    title: "Freelance",
-    copy: ["Experimenting, learning,", "and building in public."],
+    title: "Hackathons & Products",
+    copy: ["GenAI Mumbai Top 75 Finalist", "& VEGA Hackathon Team Lead."],
     Icon: SparkleIcon,
   },
 ];
 
 const SOCIALS = [
-  { label: "GITHUB", href: "https://github.com/omdhuri", Icon: GithubIcon },
-  { label: "LINKEDIN", href: "https://www.linkedin.com/in/om-dhuri/", Icon: LinkedinIcon },
-  { label: "X/TWITTER", href: "https://x.com/omdhuri_", Icon: XIcon },
+  { label: "GITHUB", href: ENTITY.socials.github, Icon: GithubIcon },
+  { label: "LINKEDIN", href: ENTITY.socials.linkedin, Icon: LinkedinIcon },
+  { label: "X/TWITTER", href: ENTITY.socials.x, Icon: XIcon },
 ];
 
 export default function Hero() {
@@ -56,8 +58,8 @@ export default function Hero() {
       className="relative isolate flex w-full flex-col overflow-hidden bg-canvas lg:min-h-[calc(100svh-80px)] lg:pb-0"
     >
       {/* ------------ ambient background ------------ */}
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute top-[-18%] left-1/2 h-[70vw] w-[70vw] max-w-[1000px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,#ffffff_0%,rgba(255,255,255,0)_68%)]" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 [contain:layout_paint]">
+        <div className="absolute top-0 left-1/2 h-[70vw] w-[70vw] max-w-[1000px] -translate-x-1/2 -translate-y-[18%] rounded-full bg-[radial-gradient(circle,#ffffff_0%,rgba(255,255,255,0)_68%)]" />
         <div className="absolute bottom-0 left-0 h-[40%] w-full bg-[linear-gradient(to_top,rgba(255,255,255,0.7),rgba(255,255,255,0))]" />
       </div>
 
@@ -66,35 +68,42 @@ export default function Hero() {
         {/* ---- left copy ---- */}
         <div className="relative z-20 px-5 max-lg:order-3 max-lg:mt-6 max-lg:flex max-lg:flex-col max-lg:items-center max-lg:text-center sm:px-8 lg:w-[360px] lg:shrink-0 lg:px-0 xl:w-[420px]">
           <p
-            className="reveal hidden text-[12px] font-medium tracking-[0.3em] text-neutral-500 uppercase lg:block"
+            className="reveal hidden text-[12px] font-medium tracking-[0.3em] text-neutral-600 uppercase lg:block"
             data-delay="60"
           >
             I Build
           </p>
 
-          <h1
+          <p
             className="reveal mt-4 hidden text-[clamp(2.75rem,9vw,4.7rem)] leading-[0.95] font-extrabold tracking-[-0.035em] text-ink lg:block"
             data-delay="120"
           >
             Digital
             <br />
             Experiences
-          </h1>
-
-          <p
-            className="reveal mt-6 hidden max-w-[300px] text-[12.5px] leading-[1.9] font-medium tracking-[0.14em] text-neutral-500 uppercase lg:block"
-            data-delay="200"
-          >
-            That are fast, accessible
-            <br className="hidden sm:block" /> and built to scale.
           </p>
 
-          {/* Mobile-only bio text based on inspiration */}
           <p
-            className="reveal max-w-[340px] text-[13.5px] font-medium leading-[1.7] text-neutral-500 lg:hidden"
+            className="reveal mt-6 hidden max-w-[350px] text-[13.5px] leading-[1.65] font-medium text-neutral-600 lg:block"
             data-delay="200"
           >
-            I build modern, fast and scalable digital experiences with <span className="font-bold text-ink">clean code</span> and <span className="font-bold text-ink">thoughtful design</span>.
+            <strong className="font-semibold text-ink">Om Dhuri</strong> is a Software &amp; Generative AI Engineer at{" "}
+            <strong className="font-semibold text-ink">DMCE, Navi Mumbai</strong> — Oracle GenAI Certified, building{" "}
+            <strong className="font-semibold text-ink">CharismaAI</strong>,{" "}
+            <strong className="font-semibold text-ink">SkillSync</strong>, and{" "}
+            <strong className="font-semibold text-ink">TripGenie</strong>.
+          </p>
+
+          {/* Mobile-only executive summary */}
+          <p
+            className="reveal max-w-[340px] text-[13.5px] font-medium leading-[1.7] text-neutral-600 lg:hidden"
+            data-delay="200"
+          >
+            <strong className="font-semibold text-ink">Om Dhuri</strong> is a Software &amp; Generative AI Engineer at{" "}
+            <strong className="font-semibold text-ink">DMCE, Navi Mumbai</strong> — building{" "}
+            <strong className="font-semibold text-ink">CharismaAI</strong>,{" "}
+            <strong className="font-semibold text-ink">SkillSync</strong>, and{" "}
+            <strong className="font-semibold text-ink">TripGenie</strong>.
           </p>
 
           <div className="reveal mt-8 flex w-full max-w-[340px] flex-row items-center justify-center gap-2 sm:w-auto lg:mt-11" data-delay="280">
@@ -110,8 +119,8 @@ export default function Hero() {
             </a>
 
             <a
-              href="/resume.pdf"
-              download="Om_Dhuri_Resume.pdf"
+              href={ENTITY.resumePath}
+              download={ENTITY.resumeFilename}
               className="group flex h-[48px] flex-1 items-center justify-center gap-2 rounded-full bg-white px-3 shadow-[0_4px_14px_rgba(0,0,0,0.05)] ring-1 ring-black/5 transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0_14px_44px_-20px_rgba(0,0,0,0.15)] sm:h-13 sm:w-auto sm:px-6"
             >
               <span className="whitespace-nowrap text-[9px] font-semibold tracking-[0.15em] text-ink uppercase sm:text-[11px]">
@@ -127,7 +136,7 @@ export default function Hero() {
           className="relative z-20 mt-14 px-5 max-lg:order-4 sm:px-8 lg:mt-0 lg:w-[290px] lg:shrink-0 lg:px-0 xl:w-[320px]"
         >
           <div className="reveal flex items-center gap-4">
-            <span className="text-[11px] font-medium tracking-[0.26em] text-neutral-500 uppercase">
+            <span className="text-[11px] font-medium tracking-[0.26em] text-neutral-600 uppercase">
               Focused on
             </span>
             <span className="h-px w-14 bg-neutral-400/60 lg:w-[52px]" />
@@ -144,13 +153,13 @@ export default function Hero() {
                   <Icon className="h-[22px] w-[22px] text-ink" />
                 </span>
                 <div className="pt-0.5">
-                  <span className="block text-[11px] font-medium tracking-[0.1em] text-neutral-400">
+                  <span className="block text-[11px] font-medium tracking-[0.1em] text-neutral-600">
                     {n}
                   </span>
-                  <h3 className="mt-1 text-[13px] font-bold tracking-[0.06em] text-ink uppercase">
+                  <h2 className="mt-1 text-[13px] font-bold tracking-[0.06em] text-ink uppercase">
                     {title}
-                  </h3>
-                  <p className="mt-2 text-[13px] leading-[1.55] text-neutral-500">
+                  </h2>
+                  <p className="mt-2 text-[13px] leading-[1.55] text-neutral-600">
                     {copy[0]}
                     <br className="hidden sm:block" /> {copy[1]}
                   </p>
@@ -162,7 +171,7 @@ export default function Hero() {
       </div>
 
       {/* ------------ portrait ------------ */}
-      <div className="relative z-10 mx-auto mt-20 w-full max-w-[420px] px-6 max-lg:order-1 lg:absolute lg:bottom-[23%] lg:left-1/2 lg:mt-0 lg:h-[70%] lg:w-auto lg:max-w-none lg:-translate-x-1/2 lg:px-0">
+      <div className="relative z-10 mx-auto mt-20 w-full max-w-[420px] px-6 max-lg:order-1 lg:absolute lg:bottom-[23%] lg:left-1/2 lg:mt-0 lg:aspect-[4/3] lg:h-[70%] lg:w-auto lg:max-w-none lg:-translate-x-1/2 lg:px-0">
         
         {/* Aspect wrapper ensures circles share exact geometric center relative to the image bounds */}
         <div className="absolute top-1/2 left-1/2 w-[calc(100%-3rem)] -translate-x-1/2 -translate-y-1/2 aspect-square lg:h-full lg:w-auto pointer-events-none select-none">
@@ -203,35 +212,36 @@ export default function Hero() {
 
         <img
           src={portrait}
-          alt="Om Dhuri, creative developer, wearing a black hoodie"
-          className="portrait-fade reveal relative z-10 mx-auto h-full w-full object-contain object-bottom pointer-events-none select-none lg:w-auto"
-          data-delay="80"
-          width={900}
-          height={1100}
+          srcSet={ENTITY.portraitSrcSet}
+          sizes="(min-width: 1024px) 620px, (min-width: 640px) 420px, 372px"
+          alt={ENTITY.portraitAlt}
+          className="portrait-fade relative z-10 mx-auto aspect-[4/3] h-full w-full object-contain object-bottom pointer-events-none select-none lg:w-auto"
+          width={720}
+          height={540}
           loading="eager"
-          decoding="async"
+          fetchPriority="high"
         />
       </div>
 
       {/* ------------ name block ------------ */}
       <div className="relative z-20 flex w-full flex-col items-center px-4 max-lg:order-2 lg:px-6 lg:pb-0">
-        {/* creative developer pill */}
-        <span className="reveal glass-pill inline-flex items-center gap-4 rounded-full border border-white/70 px-8 py-[15px] shadow-[0_14px_44px_-20px_rgba(0,0,0,0.45)] lg:px-[38px] lg:py-[17px]">
+        {/* role pill */}
+        <span className="reveal glass-pill inline-flex h-[48px] items-center gap-4 rounded-full border border-white/70 px-8 shadow-[0_14px_44px_-20px_rgba(0,0,0,0.45)] lg:h-[52px] lg:px-[38px]">
           <AsteriskIcon className="h-4 w-4 text-accent" />
-          <span className="text-[12px] font-semibold tracking-[0.24em] text-ink uppercase lg:text-[14px]">
-            Creative Developer
+          <span className="text-[12px] leading-none font-semibold tracking-[0.24em] text-ink uppercase lg:text-[14px]">
+            Software &amp; AI Engineer
           </span>
         </span>
 
-        <h2
+        <h1
           className="reveal mt-4 w-full text-center text-[clamp(2.9rem,12.4vw,12.6rem)] leading-[0.82] font-extrabold tracking-[-0.025em] text-ink lg:mt-3"
           data-delay="90"
         >
-          <span className="sr-only">Om Dhuri</span>
+          <span className="sr-only">Om Dhuri — Software and Generative AI Engineer</span>
           <span aria-hidden className="inline-block whitespace-nowrap">
             OM&nbsp;&nbsp;DHURI
           </span>
-        </h2>
+        </h1>
 
         <p
           className="reveal mt-4 text-center text-[11px] font-medium tracking-[0.22em] text-neutral-600 uppercase lg:mt-[18px] lg:text-[15px]"
@@ -255,6 +265,7 @@ export default function Hero() {
                   href={href}
                   target="_blank"
                   rel="noreferrer"
+                  aria-label={label}
                   className="group flex items-center justify-center gap-2.5 rounded-full px-2 py-2.5 transition-colors sm:gap-3.5 sm:px-4"
                 >
                   <Icon className="h-[19px] w-[19px] shrink-0 text-ink transition-transform duration-300 group-hover:-translate-y-0.5 sm:h-[21px] sm:w-[21px]" />
@@ -282,7 +293,7 @@ export default function Hero() {
         aria-hidden
         className="absolute bottom-[52px] left-[46px] z-20 hidden flex-col items-center gap-6 xl:flex"
       >
-        <span className="text-[11px] font-medium tracking-[0.28em] text-neutral-500 uppercase [writing-mode:vertical-rl] rotate-180">
+        <span className="text-[11px] font-medium tracking-[0.28em] text-neutral-600 uppercase [writing-mode:vertical-rl] rotate-180">
           Scroll to explore
         </span>
         <span className="scroll-line relative h-[62px] w-px overflow-hidden bg-neutral-300" />

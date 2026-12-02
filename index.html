@@ -5,27 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Primary Meta -->
-    <title>Om Dhuri — Creative Developer</title>
+    <title>Om Dhuri — Software &amp; Generative AI Engineer</title>
     <meta
       name="description"
-      content="Om Dhuri is a creative developer and 3rd-year CS student from India — building fast, accessible, and beautifully crafted digital experiences."
+      content="Om Dhuri is a Software &amp; Generative AI Engineer and Computer Engineering student at DMCE, building full-stack AI apps like CharismaAI and SkillSync."
     />
     <meta name="author" content="Om Dhuri" />
-    <meta name="keywords" content="Om Dhuri, creative developer, web developer, React, TypeScript, frontend, India, portfolio" />
+    <meta
+      name="keywords"
+      content="Om Dhuri, Om Rajan Dhuri, Software Engineer, Generative AI Engineer, DMCE, Navi Mumbai, CharismaAI, SkillSync, TripGenie, Python, FastAPI, React"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#f2f2f2" />
 
     <!-- Canonical -->
-    <link rel="canonical" href="https://om-dhuri.vercel.app" />
+    <link rel="canonical" href="__SITE_URL__/" />
 
     <!-- Open Graph (Facebook, LinkedIn, WhatsApp previews) -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://om-dhuri.vercel.app" />
-    <meta property="og:title" content="Om Dhuri — Creative Developer" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:title" content="Om Dhuri — Software &amp; Generative AI Engineer" />
     <meta
       property="og:description"
-      content="Om Dhuri is a creative developer and 3rd-year CS student from India — building fast, accessible, and beautifully crafted digital experiences."
+      content="Om Dhuri is a Software &amp; Generative AI Engineer and Computer Engineering student at DMCE, building full-stack AI apps like CharismaAI and SkillSync."
     />
-    <meta property="og:image" content="https://om-dhuri.vercel.app/images/og-image.png" />
+    <meta property="og:image" content="__SITE_URL__/images/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_IN" />
@@ -35,28 +39,272 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@omdhuri_" />
     <meta name="twitter:creator" content="@omdhuri_" />
-    <meta name="twitter:title" content="Om Dhuri — Creative Developer" />
+    <meta name="twitter:title" content="Om Dhuri — Software &amp; Generative AI Engineer" />
     <meta
       name="twitter:description"
-      content="Om Dhuri is a creative developer and 3rd-year CS student from India — building fast, accessible, and beautifully crafted digital experiences."
+      content="Om Dhuri is a Software &amp; Generative AI Engineer and Computer Engineering student at DMCE, building full-stack AI apps like CharismaAI and SkillSync."
     />
-    <meta name="twitter:image" content="https://omdhuri.dev/images/og-image.png" />
+    <meta name="twitter:image" content="__SITE_URL__/images/og-image.png" />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Hero Image & Font Preload -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/portrait-720.webp"
+      imagesrcset="/images/portrait-480.webp 480w, /images/portrait-720.webp 720w, /images/portrait-960.webp 960w"
+      imagesizes="(min-width: 1024px) 620px, (min-width: 640px) 420px, 372px"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/inter-latin.woff2"
+      crossorigin
     />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <link rel="icon" type="image/png" href="/images/favicon-64.png" />
     <link rel="apple-touch-icon" href="/images/favicon.png" />
+
+    <!-- Knowledge Graph @graph JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "__SITE_URL__/#website",
+            "url": "__SITE_URL__/",
+            "name": "Om Dhuri",
+            "description": "Official portfolio and entity home of Om Dhuri, Software and Generative AI Engineer.",
+            "inLanguage": "en-IN",
+            "publisher": {
+              "@id": "__SITE_URL__/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "__SITE_URL__/#webpage",
+            "url": "__SITE_URL__/",
+            "name": "Om Dhuri — Software & Generative AI Engineer",
+            "isPartOf": {
+              "@id": "__SITE_URL__/#website"
+            },
+            "mainEntity": {
+              "@id": "__SITE_URL__/#person"
+            },
+            "about": {
+              "@id": "__SITE_URL__/#person"
+            },
+            "dateModified": "2026-12-02",
+            "inLanguage": "en-IN"
+          },
+          {
+            "@type": "Person",
+            "@id": "__SITE_URL__/#person",
+            "name": "Om Dhuri",
+            "alternateName": "Om Rajan Dhuri",
+            "url": "__SITE_URL__/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "__SITE_URL__/images/portrait-960.webp",
+              "width": 960,
+              "height": 720
+            },
+            "email": "mailto:omdhuri.dev@gmail.com",
+            "jobTitle": "Software & Generative AI Engineer",
+            "description": "Om Dhuri is a software and generative AI engineer and Computer Engineering student at Datta Meghe College of Engineering (DMCE), Navi Mumbai. He builds full-stack web applications and AI systems including CharismaAI, SkillSync, and TripGenie.",
+            "disambiguatingDescription": "Om Dhuri (Om Rajan Dhuri) is an Indian Computer Engineering undergraduate (Class of 2028) at Datta Meghe College of Engineering (DMCE), Airoli, Navi Mumbai, based in Kalyan, Maharashtra, specializing in Python, FastAPI, React, TypeScript, and Google Gemini generative AI applications.",
+            "homeLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Kalyan",
+                "addressRegion": "Maharashtra",
+                "addressCountry": "IN"
+              }
+            },
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Datta Meghe College of Engineering",
+                "sameAs": "https://www.dmce.ac.in/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Mumbai",
+                "sameAs": "https://mu.ac.in/"
+              }
+            ],
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional",
+                "credentialCategory": "certification",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Oracle University"
+                },
+                "datePublished": "2025-10"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+                "credentialCategory": "certification",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Oracle University"
+                },
+                "datePublished": "2025-09"
+              }
+            ],
+            "award": [
+              "Grand Finalist (Top 75 out of 418+ teams), GenAI Hackathon Mumbai (Google for Developers)",
+              "College Level Top 50, Smart India Hackathon 2025"
+            ],
+            "knowsAbout": [
+              "Generative AI",
+              "Google Gemini API",
+              "Python",
+              "FastAPI",
+              "Flask",
+              "React",
+              "TypeScript",
+              "Tailwind CSS",
+              "SQLite",
+              "MySQL",
+              "Supabase",
+              "Full-Stack Web Development"
+            ],
+            "sameAs": [
+              "https://github.com/omdhuri",
+              "https://www.linkedin.com/in/om-dhuri/",
+              "https://x.com/omdhuri_"
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "__SITE_URL__/#project-charismaai",
+            "name": "CharismaAI",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "description": "Multimodal AI interview performance coach with video recording and Gemini-powered feedback, built for GenAI Hackathon Mumbai.",
+            "programmingLanguage": ["Python", "JavaScript"],
+            "author": { "@id": "__SITE_URL__/#person" },
+            "creator": { "@id": "__SITE_URL__/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "__SITE_URL__/#project-skillsync",
+            "name": "SkillSync",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "url": "https://skill-sync-ten-ecru.vercel.app",
+            "description": "AI-powered career management platform with 23+ structured career roadmaps, resume builder, and Recharts visual analytics.",
+            "programmingLanguage": ["TypeScript", "JavaScript"],
+            "author": { "@id": "__SITE_URL__/#person" },
+            "creator": { "@id": "__SITE_URL__/#person" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "__SITE_URL__/#project-sahyadri-ecommerce",
+            "name": "Regional Food E-Commerce (Sahyadri International)",
+            "applicationCategory": "ShoppingApplication",
+            "operatingSystem": "Web",
+            "url": "https://sahyadri-international.vercel.app",
+            "description": "Responsive freelance storefront for Sahyadri International featuring WhatsApp Business API order placement.",
+            "programmingLanguage": ["JavaScript"],
+            "author": { "@id": "__SITE_URL__/#person" },
+            "creator": { "@id": "__SITE_URL__/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "__SITE_URL__/#project-smart-cafe",
+            "name": "Smart Café Ordering System",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "QR-code café ordering system with Flask CRUD REST APIs, SQLite persistence, and real-time kitchen tracking.",
+            "programmingLanguage": ["Python", "JavaScript"],
+            "author": { "@id": "__SITE_URL__/#person" },
+            "creator": { "@id": "__SITE_URL__/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "__SITE_URL__/#project-tripgenie",
+            "name": "TripGenie",
+            "applicationCategory": "TravelApplication",
+            "operatingSystem": "Web",
+            "description": "Smart travel itinerary planner generating personalized trip recommendations by mood, preferences, and budget, built in 12 hours at VEGA Hackathon (February 2026).",
+            "programmingLanguage": ["Python", "JavaScript"],
+            "author": { "@id": "__SITE_URL__/#person" },
+            "creator": { "@id": "__SITE_URL__/#person" }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Entity FAQ JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Om Dhuri?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Om Dhuri (Om Rajan Dhuri) is a Software and Generative AI Engineer and Bachelor of Engineering in Computer Engineering student at Datta Meghe College of Engineering (DMCE), Airoli, Navi Mumbai (Class of 2028, 8.25 CGPA)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What certifications does Om Dhuri hold?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Om Dhuri earned the Oracle Cloud Infrastructure 2025 Certified Generative AI Professional credential in October 2025 and the Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate credential in September 2025 from Oracle University."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is CharismaAI built by Om Dhuri?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CharismaAI is an AI interview performance coaching platform built by Om Dhuri using Python, FastAPI, JavaScript, and the Google Gemini API for multimodal video interview analysis. It reached the Grand Finale (Top 75 out of 418+ teams) at GenAI Hackathon Mumbai."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is SkillSync by Om Dhuri?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SkillSync is an AI-powered career management web application built by Om Dhuri with React, Vite, Tailwind CSS, and Recharts. Deployed at skill-sync-ten-ecru.vercel.app, it offers 23+ career path roadmaps, visual analytics, and a resume builder."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technologies does Om Dhuri work with?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Om Dhuri builds backends with Python, FastAPI, Flask, MySQL, SQLite, and Supabase, and frontends with React, TypeScript, JavaScript, and Tailwind CSS, alongside Google Gemini API integrations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can recruiters contact or hire Om Dhuri?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recruiters and teams seeking software engineering or generative AI interns can email Om Dhuri at omdhuri.dev@gmail.com, download his resume directly from this portfolio, or connect via LinkedIn (linkedin.com/in/om-dhuri/) and GitHub (github.com/omdhuri)."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
