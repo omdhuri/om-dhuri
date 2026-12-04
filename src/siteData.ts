@@ -55,11 +55,9 @@ export const TECH_MARQUEE = [
   "Node.js",
   "Express.js",
   "FastAPI",
-  "Flask",
   "Tailwind CSS",
   "MongoDB",
   "MySQL",
-  "Supabase",
 ] as const;
 
 export const PROJECTS: ProjectItem[] = [
