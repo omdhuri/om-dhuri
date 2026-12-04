@@ -70,26 +70,27 @@ ${routes
 
   const llms = `# Om Dhuri
 
-> Om Dhuri (Om Rajan Dhuri) is a Software and Generative AI Engineer and Computer Engineering student at Datta Meghe College of Engineering (DMCE), Navi Mumbai (Class of 2028, 8.25 CGPA).
+> Om Dhuri (Om Rajan Dhuri) is a 3rd-year Computer Engineering student at Datta Meghe College of Engineering (DMCE), Navi Mumbai (Class of 2028, 8.25 CGPA), building full-stack web apps and AI/ML products with React, Node.js, and FastAPI. Seeking Backend and Full-Stack internships.
 
-## Entity Home & Resume
+## Portfolio & Resume
 
-- [Om Dhuri Portfolio](${cleanUrl}/): Official portfolio, entity executive summary, technical stack, Oracle OCI certifications, and FAQ.
-- [Om Dhuri Resume (PDF)](${cleanUrl}/resume.pdf): Academic record, technical skills, hackathon placements, and contact details.
+- [Om Dhuri Portfolio](${cleanUrl}/): Profile overview, technical skills, hackathon placements, Oracle OCI certifications, and FAQ.
+- [Om Dhuri Resume (PDF)](${cleanUrl}/resume.pdf): Full academic record, skills matrix, project links, and contact details.
 
-## Flagship Projects
+## Shipped Projects & Hackathons
 
-- [CharismaAI](${cleanUrl}/#charisma-ai): Multimodal AI interview performance coach built with Python, FastAPI, Google Gemini API, and JavaScript (GenAI Hackathon Mumbai Top 75 of 418+ teams).
-- [SkillSync](https://skill-sync-ten-ecru.vercel.app): AI-powered career management web app with 23+ roadmaps, resume builder, and Recharts analytics.
-- [Sahyadri International E-Commerce](https://sahyadri-international.vercel.app): Freelance product catalog with WhatsApp Business API pre-filled order checkout.
-- [Smart Café Ordering System](${cleanUrl}/#smart-cafe-system): QR-code café ordering system using Python, Flask, SQLite, and React.
-- [TripGenie](${cleanUrl}/#tripgenie): Smart travel itinerary planner built in 12 hours at VEGA Hackathon (Feb 2026) with React, FastAPI, Python, and SQLite.
+- [FinShield](https://finsheild.vercel.app/): ML fraud intelligence platform with a 2,000-transaction audit queue and interactive sandbox; 1st Runner-Up (AI/ML Track) at QuantumHack Supernova 2.0 (Dec 2026). Repo: https://github.com/hmcommits/finsheild
+- [CharismaAI](https://github.com/omdhuri/CharismaAI-ML-Mumbai): AI interview performance coach with in-browser video recording and FastAPI multimodal feedback endpoints (GenAI Hackathon Mumbai 2025 Grand Finalist — Top 75 of 418+ teams).
+- [SkillSync](https://skill-sync-ten-ecru.vercel.app/): AI-powered career management platform with 23+ roadmaps, resume builder, and Recharts analytics. Repo: https://github.com/omdhuri/SkillSync
+- [Event Decor Business Website (Shree Swami Samarth Events)](https://shreeswamisamarth-events.vercel.app/): Responsive freelance client website built with React and JavaScript, optimized for Google search ranking. Repo: https://github.com/omdhuri/Event-Management-SSS
+- [Smart Café Ordering System](https://github.com/omdhuri/smart-table-order): QR-code table ordering workflow paired with Flask CRUD REST APIs, React UI, and a live kitchen dashboard.
+- [TripGenie](https://github.com/omdhuri/Vega-Hackathon): Personalized travel itinerary planner built in 12 hours as Team Leader at VEGA Hackathon (Feb 2026) using React and FastAPI.
 
 ## Verified Profiles
 
-- [GitHub](https://github.com/omdhuri): Source code and repositories by Om Dhuri.
-- [LinkedIn](https://www.linkedin.com/in/om-dhuri/): Professional profile and certifications.
-- [X (Twitter)](https://x.com/omdhuri_): Updates and build-in-public notes.
+- [GitHub](https://github.com/omdhuri): Open-source repositories and hackathon builds by Om Dhuri.
+- [LinkedIn](https://www.linkedin.com/in/om-dhuri/): Education, experience, and Oracle Cloud certifications.
+- [X (Twitter)](https://x.com/omdhuri_): Build-in-public updates and engineering notes.
 `;
 
   const domainHost = new URL(cleanUrl).hostname;
@@ -102,14 +103,15 @@ ${routes
       entries: [
         {
           identifier: `urn:air:${domainHost}:doc:llms`,
-          displayName: "Om Dhuri Portfolio & Entity Profile",
+          displayName: "Om Dhuri Portfolio & Developer Profile",
           type: 'text/markdown; profile="urn:air:agent-skills"',
           url: `${cleanUrl}/llms.txt`,
           description:
-            "Machine-readable entity summary, technical stack, Oracle OCI certifications, flagship AI projects, and contact details for Om Dhuri.",
+            "Machine-readable profile of Om Dhuri — Computer Engineering student at DMCE, Backend & Full-Stack projects (FinShield, CharismaAI, SkillSync), Oracle OCI certifications, and contact links.",
           representativeQueries: [
-            "Who is Om Dhuri?",
-            "What AI projects and certifications does Om Dhuri have?",
+            "Who is Om Dhuri and what internships is he seeking?",
+            "What projects and hackathon awards does Om Dhuri have?",
+            "What is Om Dhuri's tech stack and Oracle certifications?",
           ],
         },
       ],

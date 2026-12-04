@@ -24,7 +24,7 @@ export const SITE_URL = (
 export const ENTITY = {
   name: "Om Dhuri",
   alternateName: "Om Rajan Dhuri",
-  role: "Software & Generative AI Engineer",
+  role: "Full-Stack & Generative AI Developer",
   email: "omdhuri.dev@gmail.com",
   location: "Kalyan, Maharashtra, India",
   college: "Datta Meghe College of Engineering (DMCE), Navi Mumbai",
@@ -32,12 +32,12 @@ export const ENTITY = {
   graduationYear: "2028",
   cgpa: "8.25/10",
   canonicalBio:
-    "Om Dhuri is a software and generative AI engineer and Computer Engineering student at Datta Meghe College of Engineering (DMCE), Navi Mumbai. He builds full-stack web applications and AI systems including CharismaAI, SkillSync, and TripGenie.",
+    "Om Dhuri is a 3rd-year Computer Engineering student at Datta Meghe College of Engineering (DMCE), Navi Mumbai (8.25 CGPA), building full-stack web apps and practical AI products with React, Node.js, and FastAPI.",
   portrait: "/images/portrait-720.webp",
   portraitSrcSet:
     "/images/portrait-480.webp 480w, /images/portrait-720.webp 720w, /images/portrait-960.webp 960w",
   portraitAlt:
-    "Om Dhuri, Software and Generative AI Engineer from Datta Meghe College of Engineering, Navi Mumbai",
+    "Om Dhuri, Computer Engineering student and full-stack software developer from DMCE, Navi Mumbai",
   resumePath: "/resume.pdf",
   resumeFilename: "Om_Dhuri_Resume.pdf",
   socials: {
@@ -49,13 +49,15 @@ export const ENTITY = {
 
 export const TECH_MARQUEE = [
   "Python",
+  "C / C++",
+  "JavaScript",
+  "React",
+  "Node.js",
+  "Express.js",
   "FastAPI",
   "Flask",
-  "Google Gemini API",
-  "React",
-  "TypeScript",
   "Tailwind CSS",
-  "SQLite",
+  "MongoDB",
   "MySQL",
   "Supabase",
 ] as const;
@@ -63,88 +65,99 @@ export const TECH_MARQUEE = [
 export const PROJECTS: ProjectItem[] = [
   {
     num: "01",
-    slug: "charisma-ai",
-    title: "CharismaAI",
-    tags: ["Python", "FastAPI", "Gemini API", "JavaScript"],
-    desc: "Multimodal AI interview performance coach with video recording and Gemini-powered feedback.",
-    proof: "GenAI Hackathon Mumbai Grand Finalist — Top 75 of 418+ teams",
+    slug: "finshield",
+    title: "FinShield",
+    tags: ["AI / ML", "Fraud Intelligence", "Audit Queue", "Sandbox"],
+    desc: "Machine-learning fraud intelligence platform built with a 2,000-transaction audit queue and an interactive testing sandbox.",
+    proof: "1st Runner-Up (AI/ML Track) — QuantumHack Supernova 2.0, Dec 2026",
     visual: "bg-ink",
-    liveUrl: null,
-    repoUrl: "https://github.com/omdhuri",
+    liveUrl: "https://finsheild.vercel.app/",
+    repoUrl: "https://github.com/hmcommits/finsheild",
   },
   {
     num: "02",
-    slug: "skillsync",
-    title: "SkillSync",
-    tags: ["React", "Vite", "Tailwind CSS", "Recharts"],
-    desc: "AI-powered career management platform with 23+ structured career roadmaps, resume builder, and visual analytics.",
-    proof: "Live on Vercel with 23+ career path roadmaps",
+    slug: "charisma-ai",
+    title: "CharismaAI",
+    tags: ["Python", "FastAPI", "JavaScript", "Multimodal AI"],
+    desc: "AI interview performance coach with in-browser video recording and FastAPI endpoints returning structured, real-time feedback.",
+    proof: "Team Leader & Grand Finalist (Top 75 / 418+ teams) — GenAI Hackathon Mumbai 2025",
     visual: "bg-white",
-    liveUrl: "https://skill-sync-ten-ecru.vercel.app",
-    repoUrl: null,
+    liveUrl: null,
+    repoUrl: "https://github.com/omdhuri/CharismaAI-ML-Mumbai",
   },
   {
     num: "03",
-    slug: "sahyadri-ecommerce",
-    title: "Regional Food E-Commerce",
-    tags: ["React", "JavaScript", "WhatsApp API"],
-    desc: "Responsive freelance storefront for Sahyadri International featuring WhatsApp Business API order placement.",
-    proof: "Shipped freelance client storefront with pre-filled WhatsApp checkout",
-    visual: "bg-ink",
-    liveUrl: "https://sahyadri-international.vercel.app",
-    repoUrl: null,
+    slug: "skillsync",
+    title: "SkillSync",
+    tags: ["React", "Vite", "Tailwind CSS", "Recharts"],
+    desc: "Career management platform combining 23+ interactive career roadmaps, a resume builder, and Recharts visual analytics.",
+    proof: "Live full-stack career tool for students and early-career developers",
+    visual: "bg-white",
+    liveUrl: "https://skill-sync-ten-ecru.vercel.app/",
+    repoUrl: "https://github.com/omdhuri/SkillSync",
   },
   {
     num: "04",
-    slug: "smart-cafe-system",
-    title: "Smart Café Ordering System",
-    tags: ["Python", "Flask", "SQLite", "React"],
-    desc: "QR-code café ordering system with Flask CRUD REST APIs, SQLite persistence, and real-time kitchen tracking.",
-    proof: "End-to-end customer & kitchen order session management",
-    visual: "bg-white",
-    liveUrl: null,
-    repoUrl: "https://github.com/omdhuri",
+    slug: "event-decor-website",
+    title: "Event Decor Business Website",
+    tags: ["React", "JavaScript", "Responsive UI", "Local SEO"],
+    desc: "Responsive client website for Shree Swami Samarth Events, engineered with clean site architecture for Google search discovery.",
+    proof: "Shipped freelance build — live and ranking on Google Search",
+    visual: "bg-ink",
+    liveUrl: "https://shreeswamisamarth-events.vercel.app/",
+    repoUrl: "https://github.com/omdhuri/Event-Management-SSS",
   },
   {
     num: "05",
-    slug: "tripgenie",
-    title: "TripGenie",
-    tags: ["React", "FastAPI", "Python", "SQLite"],
-    desc: "Smart travel itinerary planner generating personalized trip recommendations by mood, preferences, and budget.",
-    proof: "Built in 12 hours as Team Leader at VEGA Hackathon (Feb 2026)",
+    slug: "smart-cafe-system",
+    title: "Smart Café Ordering System",
+    tags: ["Python", "Flask", "React", "REST APIs"],
+    desc: "QR-code table ordering workflow paired with Flask CRUD REST APIs, session handling, and a live kitchen order dashboard.",
+    proof: "End-to-end customer ordering and kitchen status tracking",
     visual: "bg-ink",
     liveUrl: null,
-    repoUrl: "https://github.com/omdhuri",
+    repoUrl: "https://github.com/omdhuri/smart-table-order",
+  },
+  {
+    num: "06",
+    slug: "tripgenie",
+    title: "TripGenie",
+    tags: ["React", "FastAPI", "Python"],
+    desc: "Personalized travel itinerary planner generating tailored trip plans from mood, preferences, and budget constraints.",
+    proof: "Built in a 12-hour sprint as Team Leader — VEGA Hackathon, Feb 2026",
+    visual: "bg-white",
+    liveUrl: null,
+    repoUrl: "https://github.com/omdhuri/Vega-Hackathon",
   },
 ];
 
 export const SKILLS_MATRIX = [
   {
-    category: "AI & Backend",
-    items: "Python, FastAPI, Flask, Google Gemini API, REST APIs",
-    appliedIn: "CharismaAI, TripGenie, Smart Café Ordering System",
+    category: "Languages & Core CS",
+    items: "Python, C/C++, JavaScript, HTML/CSS; DSA, DBMS, Operating Systems, OOP, Computer Networks",
+    appliedIn: "B.E. Computer Engineering (DMCE) & Backend Systems",
   },
   {
-    category: "Frontend",
-    items: "React, TypeScript, JavaScript, Vite, Tailwind CSS, Recharts",
-    appliedIn: "SkillSync, Sahyadri International, Portfolio",
+    category: "Web & Backend",
+    items: "React, Vite, Tailwind CSS, Node.js, Express.js, FastAPI, Flask, REST APIs",
+    appliedIn: "CharismaAI, SkillSync, Smart Café, TripGenie",
   },
   {
-    category: "Databases",
-    items: "SQLite, MySQL, Supabase",
-    appliedIn: "Smart Café Ordering System, TripGenie",
+    category: "Databases & Tools",
+    items: "MongoDB, MySQL, Supabase, Git/GitHub, Postman, VS Code, Figma",
+    appliedIn: "Production deployments, API testing & UI handoff",
+  },
+  {
+    category: "Hackathons & Campus",
+    items:
+      "QuantumHack Supernova 2.0 (1st Runner-Up, Dec 2026); GenAI Hackathon Mumbai (Top 75 / 418+); VEGA Hackathon Team Lead; CSI DMCE Media Team",
+    appliedIn: "FinShield, CharismaAI, TripGenie",
   },
   {
     category: "Certifications",
     items:
-      "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional (Oct 2025); OCI 2025 AI Foundations Associate (Sep 2025)",
+      "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional (Oct 2025); OCI 2025 Certified AI Foundations Associate (Sep 2025)",
     appliedIn: "Oracle University",
-  },
-  {
-    category: "Hackathons",
-    items:
-      "GenAI Hackathon Mumbai (Top 75 / 418+ teams); VEGA Hackathon Team Leader (Feb 2026); Smart India Hackathon 2025 (College Top 50)",
-    appliedIn: "Google for Developers, Shah & Anchor, DMCE",
   },
 ] as const;
 
@@ -152,31 +165,31 @@ export const FAQS: FaqItem[] = [
   {
     question: "Who is Om Dhuri?",
     answer:
-      "Om Dhuri (Om Rajan Dhuri) is a Software and Generative AI Engineer and Bachelor of Engineering in Computer Engineering student at Datta Meghe College of Engineering (DMCE), Airoli, Navi Mumbai (Class of 2028, 8.25 CGPA).",
+      "Om Dhuri (Om Rajan Dhuri) is a 3rd-year Computer Engineering student at Datta Meghe College of Engineering (DMCE), Airoli, Navi Mumbai (University of Mumbai, Class of 2028, 8.25 CGPA), based in Kalyan, Maharashtra. He builds and deploys full-stack web applications and AI/ML products.",
   },
   {
-    question: "What certifications does Om Dhuri hold?",
+    question: "What has Om Dhuri won or built at hackathons?",
     answer:
-      "Om Dhuri earned the Oracle Cloud Infrastructure 2025 Certified Generative AI Professional credential in October 2025 and the Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate credential in September 2025 from Oracle University.",
+      "Om Dhuri placed 1st Runner-Up in the AI/ML track at QuantumHack Supernova 2.0 (Dec 2026) with FinShield, led his team to the Grand Finale (Top 75 out of 418+ teams) at Google's GenAI Hackathon Mumbai 2025 with CharismaAI, and served as Team Leader at VEGA Hackathon (Feb 2026) building TripGenie in 12 hours.",
   },
   {
-    question: "What is CharismaAI built by Om Dhuri?",
+    question: "What is FinShield built by Om Dhuri?",
     answer:
-      "CharismaAI is an AI interview performance coaching platform built by Om Dhuri using Python, FastAPI, JavaScript, and the Google Gemini API for multimodal video interview analysis. It reached the Grand Finale (Top 75 out of 418+ teams) at GenAI Hackathon Mumbai.",
+      "FinShield is an ML fraud intelligence platform built for QuantumHack Supernova 2.0, featuring a 2,000-transaction audit queue and an interactive testing sandbox. It is deployed live at finsheild.vercel.app with source code on GitHub.",
   },
   {
-    question: "What is SkillSync by Om Dhuri?",
+    question: "What full-stack and freelance projects has Om Dhuri shipped?",
     answer:
-      "SkillSync is an AI-powered career management web application built by Om Dhuri with React, Vite, Tailwind CSS, and Recharts. Deployed at skill-sync-ten-ecru.vercel.app, it offers 23+ career path roadmaps, visual analytics, and a resume builder.",
+      "Alongside FinShield and CharismaAI, Om Dhuri built SkillSync (a career management platform with 23+ roadmaps, resume builder, and Recharts analytics), an SEO-ranked freelance website for Shree Swami Samarth Events, a QR-based Smart Café Ordering System (Flask + React), and TripGenie.",
   },
   {
-    question: "What technologies does Om Dhuri work with?",
+    question: "What technologies and certifications does Om Dhuri hold?",
     answer:
-      "Om Dhuri builds backends with Python, FastAPI, Flask, MySQL, SQLite, and Supabase, and frontends with React, TypeScript, JavaScript, and Tailwind CSS, alongside Google Gemini API integrations.",
+      "Om Dhuri works across Python, C/C++, JavaScript, React, Vite, Tailwind CSS, Node.js, Express.js, FastAPI, Flask, MongoDB, MySQL, and Supabase. He also holds two Oracle University credentials: Oracle Cloud Infrastructure 2025 Certified Generative AI Professional (Oct 2025) and OCI 2025 Certified AI Foundations Associate (Sep 2025).",
   },
   {
-    question: "How can recruiters contact or hire Om Dhuri?",
+    question: "What roles is Om Dhuri seeking and how can teams reach him?",
     answer:
-      "Recruiters and teams seeking software engineering or generative AI interns can email Om Dhuri at omdhuri.dev@gmail.com, download his resume directly from this portfolio, or connect via LinkedIn (linkedin.com/in/om-dhuri/) and GitHub (github.com/omdhuri).",
+      "Om Dhuri is seeking Backend and Full-Stack engineering internships, and also takes on select freelance web builds. Recruiters and teams can email omdhuri.dev@gmail.com, download his resume directly from this site, or connect via GitHub (github.com/omdhuri) and LinkedIn (linkedin.com/in/om-dhuri/).",
   },
 ];

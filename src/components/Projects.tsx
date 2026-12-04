@@ -56,8 +56,8 @@ export default function Projects() {
           </div>
           <div className="reveal" data-delay="140">
             <p className="max-w-[390px] text-[14px] leading-relaxed text-neutral-600">
-              Om Dhuri ships full-stack and generative AI software with Python, FastAPI, Flask, React, and the Google
-              Gemini API — spanning CharismaAI, SkillSync, and client production launches.
+              Selected full-stack, backend, and AI/ML builds by Om Dhuri — spanning hackathon podium finishes,
+              real-time Flask &amp; FastAPI services, and shipped freelance work.
             </p>
           </div>
         </div>

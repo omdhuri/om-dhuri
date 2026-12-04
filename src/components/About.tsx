@@ -3,8 +3,8 @@ import { SKILLS_MATRIX } from "../siteData";
 
 const STATS = [
   { value: "8.25", label: "DMCE B.E. CGPA" },
+  { value: "Runner-Up", label: "QuantumHack 2.0" },
   { value: "Top 75", label: "GenAI Mumbai (418+)" },
-  { value: "23+", label: "SkillSync Roadmaps" },
 ];
 
 export default function About() {
@@ -15,28 +15,29 @@ export default function About() {
         <div className="mt-12 grid gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
           <div className="reveal" data-delay="80">
             <h2 className="text-[clamp(1.9rem,3.4vw,3.3rem)] font-bold leading-[1.12] tracking-[-0.02em] text-ink">
-              Om Dhuri builds <span className="text-[#B84A00]">Generative AI</span> systems and full-stack web
-              applications engineered for speed and clarity.
+              Om Dhuri builds full-stack web apps and{" "}
+              <span className="text-[#B84A00]">practical AI</span> meant to ship and hold up in the real world.
             </h2>
           </div>
           <div>
             <div className="reveal" data-delay="160">
               <p className="text-[15.5px] leading-relaxed text-neutral-600">
-                Om Dhuri (Om Rajan Dhuri) is a Bachelor of Engineering student in Computer Engineering at Datta Meghe
-                College of Engineering (DMCE), Airoli, Navi Mumbai (University of Mumbai, Class of 2028, 8.25 CGPA),
-                based in Kalyan, Maharashtra, India.
+                I&apos;m Om Dhuri (Om Rajan Dhuri), a 3rd-year Computer Engineering student at Datta Meghe College of
+                Engineering (DMCE), Airoli, Navi Mumbai (University of Mumbai, Class of 2028, 8.25 CGPA), based in
+                Kalyan, Maharashtra.
               </p>
               <p className="mt-5 text-[15.5px] leading-relaxed text-neutral-600">
-                Certified as an Oracle Cloud Infrastructure 2025 Generative AI Professional (Oct 2025), Om Dhuri works
-                across Python, FastAPI, Flask, React, TypeScript, and the Google Gemini API — turning hackathon
-                prototypes and freelance requirements into shipped software.
+                Working across React, Node.js, Express.js, FastAPI, Flask, and MongoDB/MySQL, I focus on turning ideas
+                into live products — from placing 1st Runner-Up at QuantumHack Supernova 2.0 with FinShield and Top 75
+                at GenAI Hackathon Mumbai with CharismaAI to shipping SEO-ranked freelance client sites. Currently
+                seeking Backend and Full-Stack internships.
               </p>
             </div>
             <div className="mt-10 grid grid-cols-3 gap-4">
               {STATS.map((s, i) => (
                 <div key={s.label} className="reveal" data-delay={220 + i * 90}>
-                  <div className="rounded-[22px] bg-white px-3 py-6 text-center shadow-[inset_0_2px_10px_rgba(0,0,0,0.03)] transition-transform duration-300 hover:-translate-y-1 sm:px-4">
-                    <div className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">{s.value}</div>
+                  <div className="rounded-[22px] bg-white px-2.5 py-6 text-center shadow-[inset_0_2px_10px_rgba(0,0,0,0.03)] transition-transform duration-300 hover:-translate-y-1 sm:px-4">
+                    <div className="text-xl font-extrabold tracking-tight text-ink sm:text-3xl">{s.value}</div>
                     <div className="mt-2 text-[9.5px] font-semibold uppercase tracking-[0.16em] text-neutral-600">
                       {s.label}
                     </div>

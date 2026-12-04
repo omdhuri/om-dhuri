@@ -32,8 +32,9 @@ export default function Contact() {
             </h2>
           </div>
           <div className="reveal" data-delay="160">
-            <p className="mt-7 max-w-[440px] text-[15px] leading-relaxed text-neutral-600">
-              Have a project in mind, or just want to say hi? My inbox is always open — I usually reply within a day.
+            <p className="mt-7 max-w-[460px] text-[15px] leading-relaxed text-neutral-600">
+              Currently open to Backend and Full-Stack internships, freelance web builds, or interesting engineering
+              collaborations — I usually reply within a day.
             </p>
           </div>
           <div className="reveal mt-11 flex flex-wrap justify-center gap-6" data-delay="240">

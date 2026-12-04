@@ -7,7 +7,7 @@ export default function Faq() {
       <div className="mx-auto max-w-[1512px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <SectionHeader num="03" label="Entity FAQ" />
+            <SectionHeader num="03" label="FAQ" />
             <div className="reveal" data-delay="80">
               <h2 className="mt-8 text-[clamp(2.2rem,4.5vw,3.8rem)] font-bold leading-[1.05] tracking-[-0.03em] text-ink">
                 Frequently Asked Questions
@@ -16,8 +16,8 @@ export default function Faq() {
           </div>
           <div className="reveal" data-delay="140">
             <p className="max-w-[360px] text-[14px] leading-relaxed text-neutral-600">
-              Direct answers about Om Dhuri&apos;s engineering background, Oracle Cloud certifications, flagship AI
-              projects, and internship availability.
+              Quick answers about Om Dhuri&apos;s background, hackathon track record, shipped projects, tech stack, and
+              internship availability.
             </p>
           </div>
         </div>

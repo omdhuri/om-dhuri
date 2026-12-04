@@ -18,8 +18,8 @@ const portrait = ENTITY.portrait;
 const FOCUS = [
   {
     n: "01",
-    title: "AI & Backend Systems",
-    copy: ["Building multimodal AI & APIs", "with Python, FastAPI & Gemini."],
+    title: "Backend & APIs",
+    copy: ["Designing fast REST services", "with FastAPI, Node.js & Express."],
     Icon: CodeIcon,
   },
   {
@@ -31,7 +31,7 @@ const FOCUS = [
   {
     n: "03",
     title: "Hackathons & Products",
-    copy: ["GenAI Mumbai Top 75 Finalist", "& VEGA Hackathon Team Lead."],
+    copy: ["QuantumHack 2.0 1st Runner-Up", "& GenAI Mumbai Top 75 Finalist."],
     Icon: SparkleIcon,
   },
 ];
@@ -87,11 +87,9 @@ export default function Hero() {
             className="reveal mt-6 hidden max-w-[350px] text-[13.5px] leading-[1.65] font-medium text-neutral-600 lg:block"
             data-delay="200"
           >
-            <strong className="font-semibold text-ink">Om Dhuri</strong> is a Software &amp; Generative AI Engineer at{" "}
-            <strong className="font-semibold text-ink">DMCE, Navi Mumbai</strong> — Oracle GenAI Certified, building{" "}
-            <strong className="font-semibold text-ink">CharismaAI</strong>,{" "}
-            <strong className="font-semibold text-ink">SkillSync</strong>, and{" "}
-            <strong className="font-semibold text-ink">TripGenie</strong>.
+            I&apos;m <strong className="font-semibold text-ink">Om Dhuri</strong>, a 3rd-year Computer Engineering
+            student at <strong className="font-semibold text-ink">DMCE, Navi Mumbai</strong> — focused on building
+            clean interfaces, reliable backends, and production-ready software.
           </p>
 
           {/* Mobile-only executive summary */}
@@ -99,11 +97,9 @@ export default function Hero() {
             className="reveal max-w-[340px] text-[13.5px] font-medium leading-[1.7] text-neutral-600 lg:hidden"
             data-delay="200"
           >
-            <strong className="font-semibold text-ink">Om Dhuri</strong> is a Software &amp; Generative AI Engineer at{" "}
-            <strong className="font-semibold text-ink">DMCE, Navi Mumbai</strong> — building{" "}
-            <strong className="font-semibold text-ink">CharismaAI</strong>,{" "}
-            <strong className="font-semibold text-ink">SkillSync</strong>, and{" "}
-            <strong className="font-semibold text-ink">TripGenie</strong>.
+            I&apos;m <strong className="font-semibold text-ink">Om Dhuri</strong>, a 3rd-year CS student at{" "}
+            <strong className="font-semibold text-ink">DMCE, Navi Mumbai</strong> — focused on building clean
+            interfaces, reliable backends, and production-ready software.
           </p>
 
           <div className="reveal mt-8 flex w-full max-w-[340px] flex-row items-center justify-center gap-2 sm:w-auto lg:mt-11" data-delay="280">
